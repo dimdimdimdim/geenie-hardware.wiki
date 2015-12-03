@@ -1,6 +1,7 @@
 # Geenie Hardware Wiki
 
 This wiki describes the hardware design of the Geenie Open Source RPL calculator. Currently, there is only one version: the Geenie128, based on the STM32L476RG microcontroller.
+
 The features are described below:
 
 ### CPU
