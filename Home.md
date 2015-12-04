@@ -49,3 +49,4 @@ The features are described below:
 * 112x138x18mm
 * easy access to SWD debug port for hacking
 
+More information is available on this wiki regarding the Geenie [circuit](geenie128-circuit) and [casing](geenie128-case).
